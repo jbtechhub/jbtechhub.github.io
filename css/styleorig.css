@@ -794,6 +794,11 @@ main.review-page{
     margin-top: 10px;
 }
 
+.footer-bottom a{
+    color: white;
+    text-decoration: none;
+}
+
 /* Scroll To Top Button */
 #scrollToTopBtn {
     position: fixed;
