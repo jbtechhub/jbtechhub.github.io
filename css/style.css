@@ -74,17 +74,25 @@ nav ul li a.active {
    ========================= */
 .home-background {
     position: fixed;
-    min-width: 100vw;
-    min-height: 100vh;
+    inset: 0;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(6, 26, 64, 0.88),
+            rgba(0, 124, 145, 0.78)
+        ),
+        url('../images/background-images/home-background.webp');
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     z-index: -1;
 }
 
-.home-wrapper {
-    padding: 20px;
-    z-index: 1;
+.home-wrapper h1,
+.home-wrapper p,
+.home-wrapper .subtitle{
+    color: white !important;
 }
 
 /* =========================
@@ -107,9 +115,11 @@ nav ul li a.active {
    REVIEW CARDS
    ========================= */
 .home-wrapper{
-    background: #F1F5F5;
     width: 100%;
+    padding: 20px 20px 80px 20px;
+    z-index: 1;
 }
+
 .review-cards {
     display: grid;
     margin: 0 40px;
@@ -419,10 +429,16 @@ h1.banner-title {
 }
 
 .tablet-wrapper .card{
-    background-color: gray;
+    background-color: #006D77;
     backdrop-filter: blur(10px);
     border: 3px solid rgba(255,255,255,0.2);
     color: #fff;
+}
+.tablet-back-link .back-link,
+.tablet-wrapper h1,
+.tablet-wrapper p,
+.tablet-wrapper h2{
+    color: white !important;
 }
 
 /* =============================
